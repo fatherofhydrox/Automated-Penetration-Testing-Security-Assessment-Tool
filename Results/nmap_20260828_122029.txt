@@ -1,0 +1,62 @@
+Starting Nmap 7.98 ( https://nmap.org ) at 2026-08-28 12:20 +0530
+Nmap scan report for localhost (127.0.0.1)
+Host is up (0.00016s latency).
+Not shown: 992 closed tcp ports (reset)
+PORT     STATE    SERVICE       VERSION
+25/tcp   filtered smtp
+110/tcp  filtered pop3
+135/tcp  open     msrpc         Microsoft Windows RPC
+445/tcp  open     microsoft-ds?
+548/tcp  filtered afp
+3000/tcp open     ppp?
+3306/tcp open     mysql         MySQL 8.0.41
+9080/tcp open     glrpc?
+2 services unrecognized despite returning data. If you know the service/version, please submit the following fingerprints at https://nmap.org/cgi-bin/submit.cgi?new-service :
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port3000-TCP:V=7.98%I=7%D=8/28%Time=6A912FC2%P=i686-pc-windows-windows%
+SF:r(GetRequest,101B9,"HTTP/1\.1\x20200\x20OK\r\nAccess-Control-Allow-Orig
+SF:in:\x20\*\r\nX-Content-Type-Options:\x20nosniff\r\nX-Frame-Options:\x20
+SF:SAMEORIGIN\r\nFeature-Policy:\x20payment\x20'self'\r\nX-Recruiting:\x20
+SF:/#/jobs\r\nAccept-Ranges:\x20bytes\r\nCache-Control:\x20public,\x20max-
+SF:age=0\r\nLast-Modified:\x20Fri,\x2028\x20Aug\x202026\x2006:40:02\x20GMT
+SF:\r\nETag:\x20W/\"12518-1a04718cae3\"\r\nContent-Type:\x20text/html;\x20
+SF:charset=UTF-8\r\nContent-Length:\x2075032\r\nVary:\x20Accept-Encoding\r
+SF:\nDate:\x20Fri,\x2028\x20Aug\x202026\x2006:50:42\x20GMT\r\nConnection:\
+SF:x20close\r\n\r\n<!--\r\n\x20\x20~\x20Copyright\x20\(c\)\x202014-2026\x2
+SF:0Bjoern\x20Kimminich\x20&\x20the\x20OWASP\x20Juice\x20Shop\x20contribut
+SF:ors\.\r\n\x20\x20~\x20SPDX-License-Identifier:\x20MIT\r\n\x20\x20-->\r\
+SF:n\r\n<!doctype\x20html>\r\n<html\x20lang=\"en\"\x20data-beasties-contai
+SF:ner>\r\n<head>\r\n\x20\x20<meta\x20charset=\"utf-8\">\r\n\x20\x20<title
+SF:>OWASP\x20Juice\x20Shop</title>\r\n\x20\x20<meta\x20name=\"description\
+SF:"\x20content=\"Probably\x20the\x20most\x20modern\x20and\x20sophisticate
+SF:d\x20insecure\x20web\x20application\">\r\n\x20\x20<meta\x20name=\"viewp
+SF:ort\"\x20content=\"width=device-width,\x20initial-scale=1\">\r\n\x20\x2
+SF:0<link\x20id=\"favicon\"")%r(Help,2F,"HTTP/1\.1\x20400\x20Bad\x20Reques
+SF:t\r\nConnection:\x20close\r\n\r\n")%r(NCP,2F,"HTTP/1\.1\x20400\x20Bad\x
+SF:20Request\r\nConnection:\x20close\r\n\r\n")%r(HTTPOptions,EA,"HTTP/1\.1
+SF:\x20204\x20No\x20Content\r\nAccess-Control-Allow-Origin:\x20\*\r\nAcces
+SF:s-Control-Allow-Methods:\x20GET,HEAD,PUT,PATCH,POST,DELETE\r\nVary:\x20
+SF:Access-Control-Request-Headers\r\nContent-Length:\x200\r\nDate:\x20Fri,
+SF:\x2028\x20Aug\x202026\x2006:50:43\x20GMT\r\nConnection:\x20close\r\n\r\
+SF:n")%r(RTSPRequest,EA,"HTTP/1\.1\x20204\x20No\x20Content\r\nAccess-Contr
+SF:ol-Allow-Origin:\x20\*\r\nAccess-Control-Allow-Methods:\x20GET,HEAD,PUT
+SF:,PATCH,POST,DELETE\r\nVary:\x20Access-Control-Request-Headers\r\nConten
+SF:t-Length:\x200\r\nDate:\x20Fri,\x2028\x20Aug\x202026\x2006:50:43\x20GMT
+SF:\r\nConnection:\x20close\r\n\r\n");
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port9080-TCP:V=7.98%I=7%D=8/28%Time=6A912FBD%P=i686-pc-windows-windows%
+SF:r(GetRequest,47,"HTTP/1\.1\x20301\x20Moved\x20Permanently\nLocation:\x2
+SF:0about:blank\nConnection:\x20close\n")%r(GenericLines,47,"HTTP/1\.1\x20
+SF:301\x20Moved\x20Permanently\nLocation:\x20about:blank\nConnection:\x20c
+SF:lose\n")%r(HTTPOptions,47,"HTTP/1\.1\x20301\x20Moved\x20Permanently\nLo
+SF:cation:\x20about:blank\nConnection:\x20close\n")%r(RTSPRequest,47,"HTTP
+SF:/1\.1\x20301\x20Moved\x20Permanently\nLocation:\x20about:blank\nConnect
+SF:ion:\x20close\n")%r(FourOhFourRequest,47,"HTTP/1\.1\x20301\x20Moved\x20
+SF:Permanently\nLocation:\x20about:blank\nConnection:\x20close\n")%r(SIPOp
+SF:tions,47,"HTTP/1\.1\x20301\x20Moved\x20Permanently\nLocation:\x20about:
+SF:blank\nConnection:\x20close\n");
+Service Info: OS: Windows; CPE: cpe:/o:microsoft:windows
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+Nmap done: 1 IP address (1 host up) scanned in 126.68 seconds
+
